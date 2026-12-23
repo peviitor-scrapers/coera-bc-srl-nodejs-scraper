@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TĂIETURA TURCULUI, NR.24, ET.5, AP.503B |
 | Website | [https://co-era.com](https://co-era.com) |
 | Careers | [https://www.co-era.com/careers/](https://www.co-era.com/careers/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-22T13:49:32.629Z_
+_Generated: 2026-12-23T13:30:51.414Z_
 
 ### Go beyond for your role!
 
